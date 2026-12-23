@@ -60,6 +60,17 @@ python3 audit_r6.py 8
 python3 planted_test.py
 ```
 
+## Lean 4 check of the witnesses
+
+`Challenge.lean` states, and `Solution.lean` proves, that each of the 16 listed witnesses covers its range: the `k`-shift witnesses for `k = 1..15` cover `[2, M(k)]`, and the 16-shift witness covers `[2, 1210]`. Both files are standalone Lean 4 (no Mathlib). The proofs use `decide`, with no `sorry` and no `native_decide`, and none of the theorems depends on any axiom. `Solution.lean` also includes a negative control: dropping a shift from the `k = 2` witness makes the coverage check fail.
+
+```bash
+lean Challenge.lean -o Challenge.olean
+LEAN_PATH=. lean Solution.lean
+```
+
+Scope: this Lean check certifies only the upper side, that the witnesses cover their ranges. It does not formalize the lower bounds (that no smaller set covers further), which rest on the exhaustive search programs described above.
+
 ## Scope and limitations
 
 - **Partial result only:** This work determines exact finite values of $f(N)$ for $2 \le N \le 1210$ (and $M(k)$ for $1 \le k \le 15$). It does **not** resolve the asymptotic conjecture of Erdős Problem #32 ($|A \cap [1, N]| = o((\log N)^2)$).
