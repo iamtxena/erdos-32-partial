@@ -1,0 +1,12 @@
+brute 1 3 True False
+brute 2 8 True False
+brute 3 14 True False
+brute 4 26 True False
+sat 1 3 True False
+sat 2 8 True False
+sat 3 14 True False
+sat 4 26 True False
+sat 5 39 True False
+sat 6 94 True False
+sat 7 118 True False
+sat 8 149 True False

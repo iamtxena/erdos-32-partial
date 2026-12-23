@@ -1,0 +1,6 @@
+OK  verify_lb6 [(12, 'states=10083 violations=0'), (13, 'states=14178 violations=0'), (14, 'states=22369 violations=0'), (15, 'states=38752 violations=0')]
+OK  verify_lb [(12, 'states=10083 violations=0'), (13, 'states=14178 violations=0'), (14, 'states=22369 violations=0'), (15, 'states=38752 violations=0')]
+OK  mutant lb6: p=3 term dropped [(12, 'states=10083 violations=2390'), (13, 'states=14178 violations=2511'), (14, 'states=22369 violations=2735'), (15, 'states=38752 violations=3098')]
+OK  mutant lb6: exclusion of g1 one too strict [(12, 'states=10083 violations=1543'), (13, 'states=14178 violations=1579'), (14, 'states=22369 violations=1732'), (15, 'states=38752 violations=1922')]
+OK  mutant lb: child test one too strict [(12, 'states=10083 violations=699'), (13, 'states=14178 violations=720'), (14, 'states=22369 violations=749'), (15, 'states=38752 violations=884')]
+PLANTED TEST PASSED

@@ -1,0 +1,17 @@
+## M(10) understated as 301 (python lane)
+extra witness ok: 16 shifts cover [2,1210]
+k=10 M= 301 witness ok, FAIL: [2,302] is coverable (python, nodes=35446, 9.4s)
+FAILED
+exit 1
+## M(12) understated as 533 (C++ lane)
+extra witness ok: 16 shifts cover [2,1210]
+k=12 M= 533 witness ok, FAIL: [2,534] is coverable (verify_lb.cpp, nodes=49573, 9.2s)
+FAILED
+exit 1
+## M(12) overstated as 535 (witness)
+FAIL witness k=12
+exit 1
+## 16-set claimed to 1211
+extra witness ok: 15 shifts cover [2,958]
+FAIL extra witness N=1211
+exit 1

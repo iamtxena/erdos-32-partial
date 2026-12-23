@@ -1,0 +1,15 @@
+k= 1 M=   3 witness ok, no 1-set covers [2,4] (python, nodes=1, 0.7s)
+k= 2 M=   8 witness ok, no 2-set covers [2,9] (python, nodes=2, 0.5s)
+k= 3 M=  14 witness ok, no 3-set covers [2,15] (python, nodes=4, 0.7s)
+k= 4 M=  26 witness ok, no 4-set covers [2,27] (python, nodes=10, 0.5s)
+k= 5 M=  39 witness ok, no 5-set covers [2,40] (python, nodes=24, 0.6s)
+k= 6 M=  94 witness ok, no 6-set covers [2,95] (python, nodes=34, 0.4s)
+k= 7 M= 118 witness ok, no 7-set covers [2,119] (python, nodes=201, 0.4s)
+k= 8 M= 149 witness ok, no 8-set covers [2,150] (python, nodes=892, 0.4s)
+k= 9 M= 179 witness ok, no 9-set covers [2,180] (python, nodes=7486, 5.2s)
+k=10 M= 302 witness ok, no 10-set covers [2,303] (python, nodes=34109, 7.0s)
+k=11 M= 395 witness ok, no 11-set covers [2,396] (python, nodes=190495, 11.6s)
+k=12 M= 534 witness ok, no 12-set covers [2,535] (python, nodes=1768324, 95.6s)
+k=13 M= 591 witness ok, no 13-set covers [2,592] (c++, nodes=56180686, 201.7s)
+ALL VERIFIED
+exit 0

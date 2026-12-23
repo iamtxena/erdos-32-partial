@@ -1,0 +1,4 @@
+extra witness ok: 15 shifts cover [2,958]
+extra witness ok: 16 shifts cover [2,1210]
+k=15 M= 958 witness ok, no 15-set covers [2,959] (verify_lb6.cpp, nodes=193548373, 474.0s)
+PARTIAL run only

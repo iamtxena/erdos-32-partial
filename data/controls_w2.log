@@ -1,0 +1,24 @@
+(3, 1) COVERABLE nodes=1 A=0  slice=0/1 subproblems=1 hash=50cb7d44872f4e0a OK
+(4, 1) INFEASIBLE nodes=1 slice=0/1 subproblems=1 hash=590d19ce50dbd4ac OK
+(8, 2) COVERABLE nodes=2 A=0 1  slice=0/1 subproblems=1 hash=aecf7a02b762d4a4 OK
+(9, 2) INFEASIBLE nodes=1 slice=0/1 subproblems=1 hash=4d5d90fa386c6f83 OK
+(14, 3) COVERABLE nodes=3 A=0 1 7  slice=0/1 subproblems=1 hash=72425377f6d894e1 OK
+(15, 3) INFEASIBLE nodes=2 slice=0/1 subproblems=1 hash=bc00c0abc300380f OK
+(26, 4) COVERABLE nodes=4 A=0 1 2 3  slice=0/1 subproblems=2 hash=c584c282a53390ad OK
+(27, 4) INFEASIBLE nodes=4 slice=0/1 subproblems=2 hash=751e6572a795176d OK
+(39, 5) COVERABLE nodes=7 A=0 1 2 5 24  slice=0/1 subproblems=5 hash=74dc3457bc6bb625 OK
+(40, 5) INFEASIBLE nodes=8 slice=0/1 subproblems=4 hash=cd8bce03b1a27afe OK
+(94, 6) COVERABLE nodes=14 A=0 1 2 3 4 5  slice=0/1 subproblems=3 hash=7c648b1653ccfc29 OK
+(95, 6) INFEASIBLE nodes=10 slice=0/1 subproblems=0 hash=14650fb0739d0383 OK
+(118, 7) COVERABLE nodes=47 A=0 2 3 4 5 7 93  slice=0/1 subproblems=57 hash=205e1202a33ae26e OK
+(119, 7) INFEASIBLE nodes=96 slice=0/1 subproblems=48 hash=f3b0dc9641dde8d5 OK
+(149, 8) COVERABLE nodes=158 A=0 2 3 7 18 25 34 35  slice=0/1 subproblems=28 hash=09020c9e15474e20 OK
+(150, 8) INFEASIBLE nodes=181 slice=0/1 subproblems=26 hash=fc633c488faa67bb OK
+(179, 9) COVERABLE nodes=1049 A=0 2 3 4 5 21 28 37 116  slice=0/1 subproblems=1127 hash=fe92ede7a3921702 OK
+(180, 9) INFEASIBLE nodes=2163 slice=0/1 subproblems=1101 hash=72bcb56d46682a0a OK
+(302, 10) COVERABLE nodes=7024 A=0 1 4 5 8 9 72 73 86 87  slice=0/1 subproblems=139 hash=8ea95d859cd9cd37 OK
+(303, 10) INFEASIBLE nodes=7174 slice=0/1 subproblems=88 hash=59bcb03b7f5bb41e OK
+(395, 11) COVERABLE nodes=26225 A=0 1 2 4 5 9 52 73 77 104 216  slice=0/1 subproblems=44467 hash=09ebca91d462af56 OK
+(396, 11) INFEASIBLE nodes=52108 slice=0/1 subproblems=43701 hash=994d1a5d1a27f236 OK
+(534, 12) COVERABLE nodes=127695 A=0 1 2 5 6 8 9 55 59 63 64 166  slice=0/1 subproblems=84630 hash=3f2c477075353845 OK
+(535, 12) INFEASIBLE nodes=420309 slice=0/1 subproblems=84803 hash=4f6b55915e9d5ac5 OK

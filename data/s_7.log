@@ -1,0 +1,4 @@
+v=0 k=7 N=95 FEASIBLE t=0.00 A=0 1 2 3 5 16 22 
+v=0 k=7 N=97 FEASIBLE t=0.00 A=0 2 3 4 5 6 7 
+v=0 k=7 N=118 FEASIBLE t=0.00 A=0 2 3 4 5 7 93 
+v=0 k=7 N=119 INFEASIBLE nodes=169 t=0.00

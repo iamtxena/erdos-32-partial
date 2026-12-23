@@ -1,0 +1,17 @@
+extra witness ok: 15 shifts cover [2,958]
+k= 1 M=   3 witness ok, no 1-set covers [2,4] (python, nodes=1, 0.2s)
+k= 2 M=   8 witness ok, no 2-set covers [2,9] (python, nodes=2, 0.2s)
+k= 3 M=  14 witness ok, no 3-set covers [2,15] (python, nodes=4, 0.3s)
+k= 4 M=  26 witness ok, no 4-set covers [2,27] (python, nodes=10, 0.2s)
+k= 5 M=  39 witness ok, no 5-set covers [2,40] (python, nodes=24, 0.4s)
+k= 6 M=  94 witness ok, no 6-set covers [2,95] (python, nodes=34, 0.3s)
+k= 7 M= 118 witness ok, no 7-set covers [2,119] (python, nodes=201, 0.2s)
+k= 8 M= 149 witness ok, no 8-set covers [2,150] (python, nodes=892, 0.3s)
+k=12 M= 534 witness ok, no 12-set covers [2,535] (c++, nodes=541805, 3.1s)
+k= 9 M= 179 witness ok, no 9-set covers [2,180] (python, nodes=7486, 1.3s)
+k=10 M= 302 witness ok, no 10-set covers [2,303] (python, nodes=34109, 1.8s)
+k=13 M= 591 witness ok, no 13-set covers [2,592] (c++, nodes=9161960, 7.7s)
+k=11 M= 395 witness ok, no 11-set covers [2,396] (python, nodes=190495, 13.9s)
+k=14 M= 802 witness ok, no 14-set covers [2,803] (c++, nodes=123960353, 93.5s)
+ALL VERIFIED
+python3 verify.py  319.69s user 2.69s system 308% cpu 1:44.49 total

@@ -1,0 +1,2 @@
+115 (N,k) pairs compared, 0 disagreements
+timeout 70 python3 prune_test.py  0.60s user 0.50s system 12% cpu 8.873 total

@@ -1,0 +1,14 @@
+(N,k)=(535,12): 5/6 slices infeasible, consistent=True, nodes=211419, cpu=3s -> INCOMPLETE
+missing slice rc=1
+(N,k)=(535,12): 6/6 slices infeasible, consistent=False, nodes=253744, cpu=4s -> INCOMPLETE
+wrong hash rc=1
+(N,k)=(535,12): 5/6 slices infeasible, consistent=True, nodes=211196, cpu=3s -> INCOMPLETE
+bad rc rc=1
+(N,k)=(535,12): 6/6 slices infeasible, consistent=True, nodes=253744, cpu=4s -> COMPLETE
+intact rc=0
+COVERABLE nodes=40155 A=0 1 2 5 6 8 9 55 59 63 64 166  slice=0/3 subproblems=82510 hash=fa3aa47f85720e46
+coverable slice rc=1
+COVERABLE nodes=49568 A=0 1 4 5 8 9 54 55 58 59 62 63  slice=1/3 subproblems=82510 hash=fa3aa47f85720e46
+coverable slice rc=1
+SLICE_INFEASIBLE nodes=83049 slice=2/3 subproblems=82510 hash=fa3aa47f85720e46
+coverable slice rc=3

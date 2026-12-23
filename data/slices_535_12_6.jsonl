@@ -1,0 +1,6 @@
+{"slice": 1, "iter": 24, "rc": 3, "out": "SLICE_INFEASIBLE nodes=42548 slice=1/6 subproblems=81178 hash=5e36270fe94b9edd", "cpu": 0.6, "wall": 0.9, "sha": "e7f8991863286b76e4f2f2ede7b2d49debed0345cce755e7e33991a095657b69"}
+{"slice": 0, "iter": 24, "rc": 3, "out": "SLICE_INFEASIBLE nodes=42157 slice=0/6 subproblems=81178 hash=5e36270fe94b9edd", "cpu": 0.6, "wall": 0.9, "sha": "e7f8991863286b76e4f2f2ede7b2d49debed0345cce755e7e33991a095657b69"}
+{"slice": 2, "iter": 24, "rc": 3, "out": "SLICE_INFEASIBLE nodes=42473 slice=2/6 subproblems=81178 hash=5e36270fe94b9edd", "cpu": 0.6, "wall": 0.8, "sha": "e7f8991863286b76e4f2f2ede7b2d49debed0345cce755e7e33991a095657b69"}
+{"slice": 4, "iter": 24, "rc": 3, "out": "SLICE_INFEASIBLE nodes=41657 slice=4/6 subproblems=81178 hash=5e36270fe94b9edd", "cpu": 0.6, "wall": 0.8, "sha": "e7f8991863286b76e4f2f2ede7b2d49debed0345cce755e7e33991a095657b69"}
+{"slice": 3, "iter": 24, "rc": 3, "out": "SLICE_INFEASIBLE nodes=42584 slice=3/6 subproblems=81178 hash=5e36270fe94b9edd", "cpu": 0.6, "wall": 0.8, "sha": "e7f8991863286b76e4f2f2ede7b2d49debed0345cce755e7e33991a095657b69"}
+{"slice": 5, "iter": 24, "rc": 3, "out": "SLICE_INFEASIBLE nodes=42325 slice=5/6 subproblems=81178 hash=5e36270fe94b9edd", "cpu": 0.6, "wall": 0.8, "sha": "e7f8991863286b76e4f2f2ede7b2d49debed0345cce755e7e33991a095657b69"}

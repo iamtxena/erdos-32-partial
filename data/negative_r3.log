@@ -1,0 +1,6 @@
+extra witness ok: 15 shifts cover [2,958]
+k=12 M= 533 witness ok, FAIL: [2,534] is coverable (c++, nodes=49580, 2.9s)
+FAILED
+M(12)-1 -> exit 1
+FAIL witness k=12
+M(12)1 -> exit 1

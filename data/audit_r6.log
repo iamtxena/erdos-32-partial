@@ -1,0 +1,28 @@
+witness k=1 claimed 3 true reach 3 True
+witness k=2 claimed 8 true reach 8 True
+witness k=3 claimed 14 true reach 14 True
+witness k=4 claimed 26 true reach 26 True
+witness k=5 claimed 39 true reach 39 True
+witness k=6 claimed 94 true reach 94 True
+witness k=7 claimed 118 true reach 118 True
+witness k=8 claimed 149 true reach 149 True
+witness k=9 claimed 179 true reach 179 True
+witness k=10 claimed 302 true reach 302 True
+witness k=11 claimed 395 true reach 395 True
+witness k=12 claimed 534 true reach 534 True
+witness k=13 claimed 591 true reach 591 True
+witness k=14 claimed 802 true reach 802 True
+witness k=15 claimed 958 true reach 958 True
+witness k=15 claimed 958 true reach 958 True
+witness k=16 claimed 1210 true reach 1210 True
+f: {128: 8, 256: 10, 512: 12, 802: 14, 803: 15, 958: 15, 959: 16}
+search k=1: [2,3] (True, 2), [2,4] (False, 1) True
+search k=2: [2,8] (True, 3), [2,9] (False, 2) True
+search k=3: [2,14] (True, 7), [2,15] (False, 4) True
+search k=4: [2,26] (True, 5), [2,27] (False, 10) True
+search k=5: [2,39] (True, 14), [2,40] (False, 24) True
+search k=6: [2,94] (True, 7), [2,95] (False, 50) True
+search k=7: [2,118] (True, 31), [2,119] (False, 724) True
+search k=8: [2,149] (True, 1905), [2,150] (False, 2222) True
+search k=9: [2,179] (True, 34298), [2,180] (False, 47475) True
+AUDIT PASSED
